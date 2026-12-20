@@ -70,12 +70,33 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
 
 ### 📜 Certificaciones
 
-- **AWS Academy Cloud Foundations**
-- **Cisco CCNA: Introduction to Networks**
-- Certificaciones de carrera INACAP: *Desarrollador Full Stack*, *Diseño Ágil de Sistemas*, *Diseño y Gestión de Base de Datos*, *Desarrollo de Aplicaciones Básicas* y *Soporte Computacional*.
+**INACAP · Certificados de especialidad (Ingeniería en Informática)**
+
+| Certificado | Asignaturas |
+|---|---|
+| 💻 Desarrollador Full Stack | Programación Back End · Programación Front End |
+| 🧩 Desarrollo de Aplicaciones Básicas | Introducción a la Programación · Programación Orientada a Objetos |
+| 🗄️ Diseño y Gestión de Base de Datos | Fundamentos de Base de Datos · Bases de Datos No Estructuradas |
+| 📐 Diseño Ágil de Sistemas | Diseño de Sistemas · Desarrollo Ágil |
+| ☁️ Arquitectura Cloud | Tecnología Cloud · Seguridad de la Información · Redes de Datos |
+| 🚀 Innovación y Emprendimiento | Innovación y Emprendimiento I, II y III |
+| 🖥️ Soporte Computacional | Fundamentos de Hardware y Software · Sistemas Operativos |
+
+**Externas**
+
+- AWS Academy Cloud Foundations
+- Cisco CCNA: Introduction to Networks
+
+### 🤝 Habilidades blandas
+
+- **Trabajo en equipo:** la mayoría de mis proyectos los desarrollé en grupos de 2 a 4 personas, coordinando tareas entre la app móvil y la web.
+- **Comunicación:** he presentado y defendido proyectos frente a docentes y comisiones, incluido mi proyecto de título.
+- **Resolución de problemas:** busco la causa antes de aplicar un parche y pruebo hasta que la solución funcione.
+- **Aprendizaje autónomo:** aprendo por mi cuenta las herramientas que pide cada proyecto, como Firebase, la API de Gemini o Pentaho.
+- **Organización:** trabajo con metodologías ágiles, historias de usuario y sprints.
 
 ### 📫 Contacto
 
 ¿Tienes una práctica o un proyecto en mente? Escríbeme.
 
-<!-- Agregar aquí el enlace a LinkedIn cuando esté listo -->
+<a href="https://www.linkedin.com/in/edison-fern%C3%A1ndez-605117304/"><img src="https://img.shields.io/badge/LinkedIn-Edison_Fernández-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>

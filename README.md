@@ -1,0 +1,83 @@
+<h1 align="center">Hola, soy Edison Fernández 👋</h1>
+<h3 align="center">Estudiante de Ingeniería en Informática · Desarrollo móvil, web y datos</h3>
+
+<p align="center">
+  📍 Santiago, Chile &nbsp;·&nbsp; 🎓 INACAP Sede Renca &nbsp;·&nbsp; 🔎 Buscando práctica profesional en TI
+</p>
+
+---
+
+### 🙋 Sobre mí
+
+- Completé el **8.º semestre** de Ingeniería en Informática y mi proyecto de título, **FrameGymApp**, está aprobado.
+- Me muevo entre **desarrollo Android nativo**, **backend y web** y **datos y machine learning**.
+- Tengo una base fuerte en **hardware, redes y soporte**: armo y diagnostico computadores desde hace años.
+- Enfoque práctico y metódico: me gusta entender el problema, resolverlo y documentarlo bien.
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| 🏋️ **FrameGymApp** *(proyecto de título)* | App Android de entrenamiento con escaneo corporal por IA, atlas muscular, comunidad y reporte de máquinas por QR. | Kotlin · Firebase · Gemini API |
+| 🐾 [**VetGo**](https://github.com/Eddi213/VetGo) | App Android para reservar citas veterinarias y gestionar mascotas, con sincronización en tiempo real. | Kotlin · Firebase Auth · Firestore |
+| 🏥 [**CliniSalud**](https://github.com/Eddi213/CliniSalud) | Sistema web de reserva de horas médicas por especialidad, con confirmación de piso y box. | Python · Flask · MongoDB |
+
+<details>
+<summary><b>Otros trabajos académicos</b></summary>
+
+- **SismosDW:** data warehouse en esquema estrella sobre SQL Server, poblado con ETL en Pentaho Data Integration.
+- **Benchmark YOLOv8:** comparación de los modelos n, m, l y x para detección y conteo de perros y gatos.
+- **Donde Giobody:** e-commerce en WordPress con chatbot conectado a las APIs de OpenAI y Gemini.
+- **Herramientas de seguridad en Python:** cifrado asimétrico RSA con PyCryptodome y gestión de riesgos.
+
+</details>
+
+### 🛠️ Tecnologías
+
+**Móvil y web**
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white">
+</p>
+
+**Datos e IA**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Pentaho_ETL-005A9C?style=flat">
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat">
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white">
+</p>
+
+**Infraestructura, redes y documentación**
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white">
+  <img src="https://img.shields.io/badge/Mermaid-FF3670?style=flat&logo=mermaid&logoColor=white">
+</p>
+
+### 📜 Certificaciones
+
+- **AWS Academy Cloud Foundations**
+- **Cisco CCNA: Introduction to Networks**
+- Certificaciones de carrera INACAP: *Desarrollador Full Stack*, *Diseño Ágil de Sistemas*, *Diseño y Gestión de Base de Datos*, *Desarrollo de Aplicaciones Básicas* y *Soporte Computacional*.
+
+### 📫 Contacto
+
+¿Tienes una práctica o un proyecto en mente? Escríbeme.
+
+<!-- Agregar aquí el enlace a LinkedIn cuando esté listo -->

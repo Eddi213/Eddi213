@@ -9,10 +9,7 @@
 
 ### 🙋 Sobre mí
 
-- Completé el **8.º semestre** de Ingeniería en Informática y mi proyecto de título, **FrameGymApp**, está aprobado.
-- Me muevo entre **desarrollo Android nativo**, **backend y web** y **datos y machine learning**.
-- Tengo una base fuerte en **hardware, redes y soporte**: armo y diagnostico computadores desde hace años.
-- Enfoque práctico y metódico: me gusta entender el problema, resolverlo y documentarlo bien.
+Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º semestre con mi proyecto de título aprobado: FrameGymApp, una app Android que desarrollé junto a Gerard Vásquez. Donde más me siento cómodo es en el desarrollo móvil, aunque durante la carrera también me he metido en backend, web, bases de datos e incluso machine learning. Hace años que armo y reparo computadores por gusto, por eso el hardware, las redes o el soporte técnico me resultan bastante familiares. Me gusta entender bien un problema antes de resolverlo, probar hasta que funcione y dejar todo documentado para que otro pueda continuarlo. Hoy busco mi práctica profesional en TI, con ganas de aprender dentro de un equipo real.
 
 ### 🚀 Proyectos destacados
 

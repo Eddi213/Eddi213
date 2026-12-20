@@ -18,13 +18,14 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| 🏋️ **FrameGymApp** *(proyecto de título)* | App Android de entrenamiento con escaneo corporal por IA, atlas muscular, comunidad y reporte de máquinas por QR. | Kotlin · Firebase · Gemini API |
+| 🏋️ [**FrameGymApp**](https://github.com/Eddi213/FrameGymApp) *(proyecto de título, con [Gerard Vásquez](https://github.com/GerardVSQ))* | App Android de entrenamiento con escaneo corporal por IA, atlas muscular, rutinas con récords personales y comunidad. | Kotlin · Jetpack Compose · Firebase · Gemini API |
 | 🐾 [**VetGo**](https://github.com/Eddi213/VetGo) | App Android para reservar citas veterinarias y gestionar mascotas, con sincronización en tiempo real. | Kotlin · Firebase Auth · Firestore |
-| 🏥 [**CliniSalud**](https://github.com/Eddi213/CliniSalud) | Sistema web de reserva de horas médicas por especialidad, con confirmación de piso y box. | Python · Flask · MongoDB |
+| 🏥 [**CliniSalud**](https://github.com/Eddi213/CliniSalud) | Sistema web de reserva de horas médicas: calendario por especialidad, bloqueo de horas tomadas, validación de RUT y cancelación de reservas. | Python · Flask · MongoDB |
 
 <details>
 <summary><b>Otros trabajos académicos</b></summary>
 
+- **[CyberTech Chilean](https://github.com/Eddi213/CyberTech-Chilean):** landing page de servicios de mantención de PC y consolas en Next.js y Tailwind CSS.
 - **SismosDW:** data warehouse en esquema estrella sobre SQL Server, poblado con ETL en Pentaho Data Integration.
 - **Benchmark YOLOv8:** comparación de los modelos n, m, l y x para detección y conteo de perros y gatos.
 - **Donde Giobody:** e-commerce en WordPress con chatbot conectado a las APIs de OpenAI y Gemini.

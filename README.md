@@ -89,14 +89,14 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
 
 ### 🤝 Habilidades blandas
 
-- **Trabajo en equipo:** la mayoría de mis proyectos los desarrollé en grupos de 2 a 4 personas, coordinando tareas entre la app móvil y la web.
+- **Trabajo en equipo:** la mayoría de mis proyectos los desarrollé en grupos de 4 o 7, siempre colaborativo y atento en cualquier cambio
 - **Comunicación:** he presentado y defendido proyectos frente a docentes y comisiones, incluido mi proyecto de título.
 - **Resolución de problemas:** busco la causa antes de aplicar un parche y pruebo hasta que la solución funcione.
-- **Aprendizaje autónomo:** aprendo por mi cuenta las herramientas que pide cada proyecto, como Firebase, la API de Gemini o Pentaho.
+- **Aprendizaje autónomo:** aprendo por mi cuenta las herramientas que pide cada proyecto.
 - **Organización:** trabajo con metodologías ágiles, historias de usuario y sprints.
 
 ### 📫 Contacto
 
-¿Tienes un proyecto en mente? Escríbeme.
+¿Tienes un proyecto en mente, desafío o práctica? Escríbeme.
 
 <a href="https://www.linkedin.com/in/edison-fern%C3%A1ndez-605117304/"><img src="https://img.shields.io/badge/LinkedIn-Edison_Fernández-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>

@@ -97,6 +97,6 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
 
 ### 📫 Contacto
 
-¿Tienes una práctica o un proyecto en mente? Escríbeme.
+¿Tienes un proyecto en mente? Escríbeme.
 
 <a href="https://www.linkedin.com/in/edison-fern%C3%A1ndez-605117304/"><img src="https://img.shields.io/badge/LinkedIn-Edison_Fernández-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>

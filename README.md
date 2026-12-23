@@ -26,6 +26,8 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
 - **SismosDW:** data warehouse en esquema estrella sobre SQL Server, poblado con ETL en Pentaho Data Integration.
 - **Benchmark YOLOv8:** comparación de los modelos n, m, l y x para detección y conteo de perros y gatos.
 - **Donde Giobody:** e-commerce en WordPress con chatbot conectado a las APIs de OpenAI y Gemini.
+- **Big Data en Ubuntu Server:** entorno Hadoop levantado con Docker Compose y trabajado solo por terminal, con ejercicios de HDFS, Hive, Spark y Kafka.
+- **Administración de servidores Red Hat:** repositorio local con yum, configuración de red y servicios DHCP, FTP, Samba y Apache.
 - **Herramientas de seguridad en Python:** cifrado asimétrico RSA con PyCryptodome y gestión de riesgos.
 
 </details>
@@ -55,6 +57,10 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Pentaho_ETL-005A9C?style=flat">
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat">
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black">
+  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white">
+  <img src="https://img.shields.io/badge/Hive-FDEE21?style=flat&logo=apachehive&logoColor=black">
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white">
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white">
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white">
@@ -63,6 +69,10 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
 **Infraestructura, redes y documentación**
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat&logo=ubuntu&logoColor=white">
+  <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=flat&logo=redhat&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white">

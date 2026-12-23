@@ -9,7 +9,7 @@
 
 ### 🙋 Sobre mí
 
-Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º semestre con mi proyecto de título aprobado: FrameGymApp, una app Android que desarrollé junto a Gerard Vásquez. Me interesa construir software de principio a fin, desde el levantamiento de requisitos y el diseño de la base de datos hasta tener una aplicación web o móvil funcionando. Me adapto bien a lo que toque desarrollar, ya sea una app en Kotlin, un backend en Python o un modelo de datos. Prefiero entender bien un problema antes de escribir código, probar hasta que funcione y dejar todo documentado para que otro pueda continuarlo. Hoy busco mi práctica profesional en TI, con ganas de aprender dentro de un equipo de desarrollo.
+Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º semestre con mi proyecto de título aprobado: FrameGymApp, una app Android que desarrollé junto a Gerard Vásquez. Me interesa construir software de principio a fin, desde el levantamiento de requisitos y el diseño de la base de datos hasta tener una aplicación web o móvil funcionando. Me adapto bien a lo que toque desarrollar, ya sea una app en Kotlin, un backend en Python o un modelo de datos. Prefiero entender bien un problema antes de escribir código, probar hasta que funcione y dejar todo documentado para que otro pueda continuarlo. En mi día a día uso herramientas de IA como Claude y Gemini para agilizar el desarrollo y aprender nuevas tecnologías, siempre revisando y entendiendo lo que implemento. Hoy busco mi práctica profesional en TI, con ganas de aprender dentro de un equipo de desarrollo.
 
 ### 🚀 Proyectos destacados
 
@@ -57,6 +57,7 @@ Soy estudiante de Ingeniería en Informática en INACAP Renca. Terminé el 8.º 
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat">
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white">
 </p>
 
 **Infraestructura, redes y documentación**
